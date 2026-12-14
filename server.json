@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "se.sopdag/sopdag",
+  "title": "Sopdag",
+  "description": "Swedish bin collection days by address, sorting guide and recycling centres. Read-only.",
+  "version": "1.0.2",
+  "websiteUrl": "https://sopdag.se/utvecklare",
+  "repository": {
+    "url": "https://github.com/echopro-create/sopdag-mcp",
+    "source": "github"
+  },
+  "icons": [
+    { "src": "https://sopdag.se/icon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] },
+    { "src": "https://sopdag.se/apple-icon.png", "mimeType": "image/png", "sizes": ["180x180"] }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://sopdag.se/mcp"
+    }
+  ]
+}
