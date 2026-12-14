@@ -1,5 +1,7 @@
 # Sopdag MCP server – Swedish bin collection days
 
+[![mcptry](https://mcptry.com/badge/se.sopdag/sopdag)](https://mcptry.com/servers/se.sopdag/sopdag)
+
 Remote MCP server for household waste in Sweden. It gives AI assistants the same answers as
 [sopdag.se](https://sopdag.se): bin collection days for an address, where to throw an everyday item, and recycling
 centres (ÅVC) with opening hours. Free, no account, no key, read-only.
