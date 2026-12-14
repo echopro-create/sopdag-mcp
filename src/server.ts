@@ -316,7 +316,10 @@ export async function handleMcp(
           e instanceof ToolError
             ? e.message
             : "Internal error while looking this up. Try again later.";
-        if (!(e instanceof ToolError)) console.log("mcp tool error", tool.name, e);
+        // Tool name and error class only: messages of upstream errors may
+        // carry the address (Workers Logs, /integritet "inga sökta adresser").
+        if (!(e instanceof ToolError))
+          console.log("mcp tool error", tool.name, (e as Error)?.name ?? typeof e);
         return done({
           content: [{ type: "text", text: message }],
           isError: true,
