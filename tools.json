@@ -25,6 +25,7 @@
         "additionalProperties": false
       },
       "annotations": {
+        "title": "Find an address",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -68,6 +69,7 @@
         "additionalProperties": false
       },
       "annotations": {
+        "title": "Bin collection days",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -113,6 +115,7 @@
         "additionalProperties": false
       },
       "annotations": {
+        "title": "Where does it go?",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
@@ -138,6 +141,7 @@
         "additionalProperties": false
       },
       "annotations": {
+        "title": "Recycling centres (ÅVC)",
         "readOnlyHint": true,
         "destructiveHint": false,
         "idempotentHint": true,
